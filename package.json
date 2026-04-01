@@ -1,0 +1,11 @@
+{
+  "name": "timesheet-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "npm run dev --prefix backend",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "description": "Local GLM OCR timesheet app"
+}
